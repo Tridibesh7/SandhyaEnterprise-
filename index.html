@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandhya Enterprise | Rice Mill - Khejuri</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2d5a27;
+            --secondary: #d4af37;
+            --light: #f9f9f9;
+            --dark: #333;
+        }
+        body { font-family: 'Hind Siliguri', sans-serif; margin: 0; padding: 0; background-color: var(--light); color: var(--dark); }
+        header { background: var(--primary); color: white; padding: 40px 20px; text-align: center; border-bottom: 5px solid var(--secondary); }
+        .hero-img { width: 100%; max-height: 400px; object-fit: cover; display: block; }
+        .container { max-width: 900px; margin: 20px auto; padding: 0 20px; }
+        .card { background: white; padding: 25px; border-radius: 12px; margin-bottom: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-top: 4px solid var(--primary); }
+        h1 { margin: 0; font-size: 2.5rem; }
+        h2 { color: var(--primary); border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        
+        .area-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 15px; }
+        .area-item { background: #fffde7; border: 1px solid var(--secondary); color: #5d4037; padding: 10px; border-radius: 8px; text-align: center; font-weight: bold; }
+
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, select { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; font-size: 1rem; }
+        .btn-whatsapp { background: #25D366; color: white; border: none; padding: 15px; width: 100%; border-radius: 8px; font-size: 1.1rem; font-weight: bold; cursor: pointer; text-decoration: none; display: block; text-align: center; margin-top: 10px; }
+        .btn-maps { background: #4285F4; color: white; text-decoration: none; padding: 12px 20px; border-radius: 8px; display: inline-block; font-weight: bold; margin-top: 10px; }
+        
+        footer { text-align: center; padding: 30px; background: #eee; color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SANDHYA ENTERPRISE</h1>
+    <p>আধুনিক রাইস মিল ও উন্নত মানের চাল সরবরাহ</p>
+</header>
+
+<img src="mill.jpg" alt="Sandhya Enterprise Rice Mill" class="hero-img">
+
+<div class="container">
+    
+    <section class="card">
+        <h2>📍 আমাদের পরিষেবা এলাকা</h2>
+        <p>আমরা নিষ্ঠার সাথে নিচের এলাকাগুলোতে পরিষেবা প্রদান করি:</p>
+        <div class="area-grid">
+            <div class="area-item">কৃষ্ণনগর</div>
+            <div class="area-item">মোহাটী</div>
+            <div class="area-item">মুকুটশিলা</div>
+            <div class="area-item">বজবজিয়া</div>
+            <div class="area-item">দেবীচক</div>
+            <div class="area-item">শ্যামচক</div>
+            <div class="area-item">হেঁড়িয়া</div>
+        </div>
+    </section>
+
+    <section class="card" id="booking">
+        <h2>📅 অনলাইনে বুকিং / অর্ডার করুন</h2>
+        <div class="form-group">
+            <label>আপনার নাম:</label>
+            <input type="text" id="name" placeholder="আপনার নাম লিখুন">
+        </div>
+        <div class="form-group">
+            <label>এলাকা বেছে নিন:</label>
+            <select id="area">
+                <option value="কৃষ্ণনগর">কৃষ্ণনগর</option>
+                <option value="মোহাটী">মোহাটী</option>
+                <option value="মুকুটশিলা">মুকুটশিলা</option>
+                <option value="বজবজিয়া">বজবজিয়া</option>
+                <option value="দেবীচক">দেবীচক</option>
+                <option value="শ্যামচক">শ্যামচক</option>
+                <option value="হেঁড়িয়া">হেঁড়িয়া</option>
+                <option value="অন্যান্য">অন্যান্য (Others)</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>পরিষেবা বেছে নিন:</label>
+            <select id="service">
+                <option value="ধান ভাঙানো">ধান ভাঙানো (Milling)</option>
+                <option value="চাল কেনা">চাল কেনা (Rice Purchase)</option>
+                <option value="তুষ কেনা">তুষ কেনা (Husk Purchase)</option>
+            </select>
+        </div>
+        
+        <button onclick="sendToWhatsApp()" class="btn-whatsapp">
+            WhatsApp-এ অর্ডার পাঠান ✅
+        </button>
+    </section>
+
+    <section class="card" style="text-align: center;">
+        <h2>📞 যোগাযোগ ও ঠিকানা</h2>
+        <p><strong>প্রোপাইটর:</strong> প্রণব কুমার মণ্ডল</p>
+        <p><strong>মোবাইল:</strong> <a href="tel:9382718620" style="text-decoration:none; color:inherit;">9382718620</a></p>
+        <p><strong>ঠিকানা:</strong> কৃষ্ণনগর, খেজুরী, পূর্ব মেদিনীপুর।</p>
+        
+        <a href="https://www.google.com/maps?q=Sandhya+Enterprise,Krishnanagar,Khejuri" target="_blank" class="btn-maps">
+            গুগল ম্যাপে লোকেশন দেখুন 🗺️
+        </a>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Sandhya Enterprise. আপনার সেবায় আমরা সর্বদা প্রস্তুত।</p>
+</footer>
+
+<script>
+    function sendToWhatsApp() {
+        const name = document.getElementById('name').value;
+        const area = document.getElementById('area').value;
+        const service = document.getElementById('service').value;
+        const phone = "919382718620"; 
+
+        if(!name) { 
+            alert("দয়া করে আপনার নাম লিখুন"); 
+            return; 
+        }
+
+        const message = `নমস্কার, আমি ${name}। আমি ${area} এলাকা থেকে ${service}-এর জন্য যোগাযোগ করছি।`;
+        const wpUrl = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+        window.open(wpUrl, '_blank');
+    }
+</script>
+
+</body>
+</html>
